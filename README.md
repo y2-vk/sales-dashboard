@@ -68,3 +68,7 @@ The generator is deterministic, so the same seed always produces the same file.
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+Part of my portfolio: **[7ussein-hup.github.io](https://7ussein-hup.github.io)** · all projects and their code on [GitHub](https://github.com/7ussein-hup).
